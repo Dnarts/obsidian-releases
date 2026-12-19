@@ -83172,5 +83172,12 @@
     "author": "artemislin",
     "description": "Turn local MetaTrader 4 records into daily trade journals with interactive chart replay on macOS. Requires a separate read-only MT4 companion. Chinese interface. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "artemislin/mt4-trade-journal-mac"
+  },
+  {
+    "id": "dnarts-theme-control",
+    "name": "Dnarts Theme Control",
+    "author": "Dnarts",
+    "description": "Control the Dnarts theme from the status bar and settings: text brightness (30–100%), 6 palettes, typography presets, Hebrew font & live scale, HTML viewer & Agent Client sync.",
+    "repo": "Dnarts/dnarts-theme-control"
   }
 ]
