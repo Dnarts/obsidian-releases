@@ -7825,5 +7825,12 @@
     "repo": "shivbcw/cotton-and-petals",
     "screenshot": "screenshots/preview.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Dnarts",
+    "author": "Dnarts",
+    "repo": "Dnarts/dnarts-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
